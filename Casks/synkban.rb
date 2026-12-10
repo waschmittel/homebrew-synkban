@@ -1,6 +1,6 @@
 cask "synkban" do
-  version "1.5.0"
-  sha256 "0b699374d7d9e660b8a3328c6c991657798a5fbd74668befa8913b7aa98d66fd"
+  version "1.6.0"
+  sha256 "b755a3bb8d5abf567a7047c5b58a9323bcc2dee3b0b4becdefd017291fb436c3"
 
   url "https://github.com/waschmittel/Synkban/releases/download/v#{version}/Synkban-v#{version}-mac-arm64.zip"
   name "Synkban"
